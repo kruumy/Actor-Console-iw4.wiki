@@ -1,1 +1,7 @@
-test
+* [Home](https://github.com/kruumy/Actor-Console-iw4/wiki/Home)
+  * [Main Controls](https://github.com/kruumy/Actor-Console-iw4/wiki/Main-Controls)
+  * [Models Tab](https://github.com/kruumy/Actor-Console-iw4/wiki/Models-Tab)
+  * [Anims Tab](https://github.com/kruumy/Actor-Console-iw4/wiki/Anims-Tab)
+  * [Weapons Tab](https://github.com/kruumy/Actor-Console-iw4/wiki/Weapons-Tab)
+  * [Pathing Tab](https://github.com/kruumy/Actor-Console-iw4/wiki/Pathing-Tab)
+  * [Console Tab](https://github.com/kruumy/Actor-Console-iw4/wiki/Console-Tab)
