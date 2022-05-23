@@ -5,12 +5,12 @@
 * Create Button
   * Creates actor where you are looking.
 * Delete Button
-  * Deletes selected actor
+  * Deletes selected actors
 * Apply All Button
   * Applies models, animations, and weapons. Also resets the actors state.
 * Auto Apply Toggle
   * Enables a mode that auto applies any change you have done instantly. Useful for browsing models and animations as well as for a quicker workflow.
 * Move Button
-  * Teleports the selected actor to your player's position
+  * Teleports the selected actor to your player's positions
 * Reset Button
   * Resets the state of the actor. (If the actor is dead, it'll comeback to life)
