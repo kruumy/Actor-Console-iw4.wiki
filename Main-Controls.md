@@ -14,3 +14,9 @@
   * Teleports the selected actor to your player's position.
 * Reset Button
   * Resets the state of the actor. (If the actor is dead, it'll comeback to life)
+
+## Artificial Actor Menu
+
+You can open this menu by right clicking on the selected 'Selected Actor Box' and selecting open. This menu is useful if you make a mistake and spawn an actor by using a command or if you accidentally close the Actor Console while setting up your actor.
+
+* More details coming soon.
