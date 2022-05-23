@@ -1,5 +1,3 @@
-WIP
-
 ## Overview
 
 * Selected Actor Box
