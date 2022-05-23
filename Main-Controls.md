@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 * Selected Actor Box
   * Allows you to see all your created actors and to select the current one you are working on.
