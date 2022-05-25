@@ -5,3 +5,4 @@
   * [Weapons Tab](https://github.com/kruumy/Actor-Console-iw4/wiki/Weapons-Tab)
   * [Pathing Tab](https://github.com/kruumy/Actor-Console-iw4/wiki/Pathing-Tab)
   * [Console Tab](https://github.com/kruumy/Actor-Console-iw4/wiki/Console-Tab)
+  * [Other Tab](https://github.com/kruumy/Actor-Console-iw4/wiki/Other-Tab)
